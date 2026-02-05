@@ -1,0 +1,7 @@
+{
+  "name": "Muelle Mar y Tierra - Registro Naval Inteligente",
+  "description": "Una plataforma avanzada para el registro y gestión de embarcaciones marítimas, integrada con IA para análisis técnico y validación de normativas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
